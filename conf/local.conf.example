@@ -1,0 +1,7 @@
+# Example settings for Raspberry Pi 3 Model B+
+# Copy the relevant settings into your build directory's conf/local.conf.
+# Never commit your personal local.conf or bblayers.conf.
+
+MACHINE = "raspberrypi3-64"
+BB_NUMBER_THREADS = "4"
+PARALLEL_MAKE = "-j 4"
