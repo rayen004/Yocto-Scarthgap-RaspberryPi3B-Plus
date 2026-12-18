@@ -1,0 +1,37 @@
+# Yocto build output and caches
+build/
+build-*/
+tmp/
+cache/
+sstate-cache/
+downloads/
+
+# Local build configuration (keep *.example templates)
+conf/local.conf
+conf/bblayers.conf
+conf/sanity_info
+*.bak
+*.swp
+*~
+
+# Generated images and root filesystems
+*.wic
+*.wic.bz2
+*.img
+*.iso
+*.ext3
+*.rootfs
+*.rootfs.*
+*.tar
+*.tar.bz2
+*.tar.gz
+*.rpm
+*.ipk
+*.deb
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
